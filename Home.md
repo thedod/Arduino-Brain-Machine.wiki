@@ -14,7 +14,8 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
 
 *   [What the machine's session does](https://archive.md/leNZO#selection-1151.0-1151.493) (short answer: helps meditation). _Note that although Altman says "14 minutes", the code has mutated over the years, and currently the session lasts about 19 minutes_.
 
-*   Machine's [session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png) _[[cruder](http://mindplacesupport.com/forum/showthread.php?3216-Intro-entrainment-programming-sequencing-questions&p=17550#post17550) than the [Proteus charts](https://cryptpad.fr/file/#/2/file/rx10VXqewerHrnbEbBEmjJcY/). We'll need to rewrite the code to be able to do them]_.  
+*   Machine's [session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png).
+
   ![Altman's session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png)
 
 
