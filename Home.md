@@ -38,7 +38,7 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
 
 *   [**The code**](../#readme) (based on [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) / [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/))  
 
+*   [Photo gallery](https://pixelfed.tokyo/c/89862350668173312)
+
 *   Machine's [session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png) _[[cruder](http://mindplacesupport.com/forum/showthread.php?3216-Intro-entrainment-programming-sequencing-questions&p=17550#post17550) than the [Proteus charts](https://cryptpad.fr/file/#/2/file/rx10VXqewerHrnbEbBEmjJcY/). We'll need to rewrite the code to be able to do them]_.  
   ![Altman's session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png)
-
-*   [Photo gallery](https://pixelfed.tokyo/c/89862350668173312)
