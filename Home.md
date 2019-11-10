@@ -6,16 +6,15 @@
 
 For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/the-brain-machine/) / [Lady Ada](https://www.adafruit.com/product/287)), hobbyists have the ability to build brainwave entrainment machines (also called called "brain machines" or "mind machines").  Let's build one too (and let's try and figure out what we're doing).
 
-### About this machine
+### About the machine
 
-*   [**Code and schematics**](https://thedod.github.io/Arduino-Brain-Machine/) (based on [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) / [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/))  
+*   [**Code and schematics**](https://thedod.github.io/Arduino-Brain-Machine/) (based on [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) / [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/)).
 
-*   [Photo gallery](https://pixelfed.tokyo/c/89862350668173312)
-
-*   [What the machine's session does](https://archive.md/leNZO#selection-1151.0-1151.493) (short answer: helps meditation). _Note that although Altman says "14 minutes", the code has mutated over the years, and currently the session lasts about 19 minutes_.
+*   [What the machine's session does](https://archive.md/leNZO#selection-1151.0-1151.493) (short answer: helps meditation). _Note that although Altman says "14 minutes", the code has mutated over the years, and currently the session is about 19 minutes long_.
 
  * [Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png).
 
+*   [Photo gallery](https://pixelfed.tokyo/c/89862350668173312)
 
 ### Useful brainwave-entrainment related links  
 
