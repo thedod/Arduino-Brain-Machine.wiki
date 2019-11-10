@@ -42,5 +42,3 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
   ![Altman's session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png)
 
 *   [Photo gallery](https://pixelfed.tokyo/c/89862350668173312)
-    
-    [![Photo gallery](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/ascii-brain-machine.jpg)](https://pixelfed.tokyo/c/89862350668173312)
