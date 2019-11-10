@@ -8,7 +8,7 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
 
 ### About this machine
 
-*   [**The code**](../#readme) (based on [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) / [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/))  
+*   [**Code and schematics**](https://thedod.github.io/Arduino-Brain-Machine/) (based on [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) / [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/))  
 
 *   [Photo gallery](https://pixelfed.tokyo/c/89862350668173312)
 
