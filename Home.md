@@ -24,7 +24,7 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
 
 *   [Tips](https://craigtavs.wordpress.com/some-thoughts-for-prospective-avs-users/) by [CraigT](https://craigtavs.wordpress.com/)  
 
-*   [The basics of brainwaves](https://cryptpad.fr/file/#/2/file/0NGS3cAdsYYv-UabkouEvMBr/) at Anna Weiss center  
+*   [The basics of brainwaves](http://annawise.com/the-work/brainwaves/) at Anna Weiss center  
 
 *   [Articles and research](https://www.monroeinstitute.org/Articles%20and%20Research) at Monroe institute  
 
