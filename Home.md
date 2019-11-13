@@ -24,7 +24,7 @@ Based on [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) 
 
 *   [Good introduction](https://www.warrior.do/brainwave-entrainment) (also an interesting [post](https://www.warrior.do/theta-brain-waves/) on theta waves).  
 
-*   [Tips](https://craigtavs.wordpress.com/some-thoughts-for-prospective-avs-users/) by [CraigT](https://craigtavs.wordpress.com/)  
+*   [Tips](https://craigtavs.wordpress.com/some-thoughts-for-prospective-avs-users/) by [CraigT](https://craigtavs.wordpress.com/).
 
 *   [The basics of brainwaves](http://annawise.com/the-work/brainwaves/) at Anna Weiss center.
 
