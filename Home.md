@@ -10,6 +10,4 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
 * [How to build](https://thedod.github.io/Arduino-Brain-Machine/) one _(code and schematics based on
   [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) /
   [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/))_.
-* [What the machine's session does](https://archive.md/leNZO#selection-1151.0-1151.493) (short answer: helps meditation). _Note that although Altman says "14 minutes", the code has mutated over the years, and currently the session is about 19 minutes long_.
-* [Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/arduino-brain-machine-session.png).
 * [Photo gallery](https://pixelfed.tokyo/c/89862350668173312).
