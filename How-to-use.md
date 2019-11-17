@@ -7,8 +7,8 @@
   * `.` [Good morning (15m)](#good-morning-15m)
   * `..` [Good night (15m)](#good-night-15m)
   * `...` [Visualization (20m)](#visualization-20m)
-  * `-` [Meditation (35m)](#meditation-35m)
-  * `--` [Meditation [Mitch Altman] (19m)](#meditation-mitch-altman-19m)
+  * `-` ["Creamy" Meditation (35m)](#creamy-meditation-35m)
+  * `--` ["Chunky" Meditation (19m)](#chunky-meditation-19m)
   * `[rapid blink]` [Brightness adjustment](#brightness-adjustment)
 
 * Push the button to start running the session (eye LEDs would blink and earphones would beep).
@@ -52,16 +52,20 @@
 
 ![Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/session-visuals-proteus-22.png)
 
-#### Meditation (35m)
+#### "Creamy" Meditation (35m)
 ##### Based on Proteus P10: Regeneration
 
 > This session is long enough to allow you to reach a state of very deep relaxation and focused concentration. Some people feel this session seems much shorter then 35 minutes. A session like this has to be used on a regular basis over a period of several weeks to help you learn to properly let go and allow yourself to become deeply relaxed. This is also a good session to use with relaxation or self-help tapes.
 
+This session is called _"creamy"_ because [like all Proteus sessions] there are smooth transitions between frequencies (as opposed to the _"chunky"_ alternative &mdash; see below).
+
 ![Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/session-meditation-proteus-10.png)
 
-#### Meditation [Mitch Altman] (19m)
+#### "Chunky" Meditation (19m)
 
-Unlike the Proteus sessions, where there are smooth transitions between frequencies (aka the _"creamy"_ method, Altman's code entrains the brain with a series of [frequency hops](https://archive.md/leNZO#selection-1151.0-1151.493) (aka the _"chunky"_ method). Although the code and data representation are completely different, it was important to keep this program as an option not only because it's a different kind of experience, but also because there may be merit to this method, as was explained to me [here](http://mindplacesupport.com/forum/showthread.php?3216-Intro-entrainment-programming-sequencing-questions&p=17556#post17556):
+based on Altman's original code (the one I forked this from).
+
+Unlike the Proteus sessions, where there are smooth transitions between frequencies (aka the _"creamy"_ method), Altman's code entrains the brain with a series of [frequency hops](https://archive.md/leNZO#selection-1151.0-1151.493) (aka the _"chunky"_ method). Although the code and data representation are completely different, it was important to keep this program as an option not only because it's a different kind of experience, but also because there may be merit to this method, as was explained to me [here](http://mindplacesupport.com/forum/showthread.php?3216-Intro-entrainment-programming-sequencing-questions&p=17556#post17556):
 
 > There exists a variety of approaches to audio visual stimulation; hopping back and forth between frequencies has been thought to improve EEG flexibility; the ADHD studies Dr. Russell etc. ran in the 90s used prototypes we built that included an EEG lead, measured the EEG in the range 13-22 Hz, and every 30 seconds would alternate stimulation at either 1 hz above or 1 hz below the "dominant" FFT bin (analyzed in 1 Hz bands). In effect, the light frequency moved around a lot, and the test kids had a verbal IQ increase on average of 10 points by the 40th session. 
 
