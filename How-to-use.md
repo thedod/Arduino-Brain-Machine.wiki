@@ -1,6 +1,6 @@
 ### How to use the machine
 
-* Once you [turn the machine on](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/brain-machine-power-switch.jpg), it enters `ready` mode, where you can use the knob
+* Once you [turn the machine on](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/brain-machine-power-switch.jpg), it enters `ready` mode, where you can use [the knob](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/brain-machine.jpg)
   to select the session you want to run. The eye-LEDs indicate which session is about
   to be select by blinking "dots" (`.`) and "dashes" (`-`):
 
