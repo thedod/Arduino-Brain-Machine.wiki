@@ -11,4 +11,5 @@ For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/
 * [How to build](https://thedod.github.io/Arduino-Brain-Machine/) one _(code and schematics based on
   [Chris Sparnicht](https://low.li/story/2011/01/arduino-brain-machine/) /
   [Mitch altman](https://makezine.com/2008/11/13/the-brain-machine/))_.
+* Useful brainwave-entrainment [[related links]].
 * [Photo gallery](https://pixelfed.tokyo/c/89862350668173312).
