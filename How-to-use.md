@@ -11,7 +11,7 @@
   * `--` ["Chunky" Meditation (19m)](#chunky-meditation-19m)
   * `[rapid blink]` [Brightness adjustment](#brightness-adjustment)
 
-* Push the button to start running the session (eye LEDs would blink and earphones would beep).
+* Push [the button](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/brain-machine.jpg) to start running the session (eye LEDs would blink and earphones would beep).
 * Whenever you want to stop, just push the button to return to `ready` mode.
 * Once the session ends (takes about 20 minutes), the machine would enter `sleep` mode
   (eye LEDs are off, saves battery [Note: it still wastes some power,
