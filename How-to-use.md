@@ -20,7 +20,7 @@
 
 ### Session descriptions and charts
 
-* The first four sessions are based on Mindplace [Proteus](http://mindplacesupport.com/proteus/) sessions ([data](https://github.com/thedod/Arduino-Brain-Machine/blob/master/ProteusStandardSessionDescriptions.pdf) courtesy of [the mindplace forum](http://mindplacesupport.com/forum/showthread.php?644-Procyon-sessions-description&p=6053#post6053)).
+* The first four sessions are based on [Mindplace](https://mindplace.com/) [Proteus](http://mindplacesupport.com/proteus/) sessions ([data](https://github.com/thedod/Arduino-Brain-Machine/blob/master/ProteusStandardSessionDescriptions.pdf) courtesy of [the mindplace forum](http://mindplacesupport.com/forum/showthread.php?644-Procyon-sessions-description&p=6053#post6053)).
 
 * The descriptions for each were copy/pasted from the original document, but the session charts were reconstructed from the actual data in the code.
 
