@@ -1,4 +1,5 @@
-### Homebrew Brainwave Entrainment _(work in progress)_
+### Self Service Brain Wash
+#### Homebrew Brainwave Entrainment
 
 [![Photo Gallery](https://pixelfed.tokyo/storage/m/9415380b19c20b948c98d7c5f1fb65710b040a9e/d07f0a138e852885aa85b4d0b6b9a1743b0dbedb/ACPLOpCHpkWP78BXqHSvv9lU2KL2dyF9j5bwgjnT.gif)](https://pixelfed.tokyo/c/89862350668173312)
 
