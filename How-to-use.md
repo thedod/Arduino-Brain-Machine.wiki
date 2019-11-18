@@ -26,7 +26,7 @@
 
 * The 5th session is Altman's original code (the one I forked this from).
 
-* The 6th "session" is a utility to set LED brightness.
+* The 6th "session" is a utility to adjust LED brightness.
 
 #### Good morning (15m)
 ##### Based on Proteus P04: 15 min Power Pause
