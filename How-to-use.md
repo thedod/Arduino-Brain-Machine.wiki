@@ -46,11 +46,13 @@
 ![Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/session-good-night-proteus-43.png)
 
 #### Visualization (20m)
-##### Based on Proteus P22: Visualization
+##### Based on Proteus P33: Mindlab Visualization
 
-> Use this when you feel tired and want a session that moves through a series of frequencies for stimulation and visualization. If you are a visual person, you will see all kinds of kaleidoscopic imagery. The session is quite enjoyable with very pleasant after-effects.
+> Use this when you feel tired and want a session that moves through a
+> series of frequencies for stimulation and visualization. If you are a visual
+> person, you will see all kinds of kaleidoscopic imagery.
 
-![Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/session-visuals-proteus-22.png)
+![Session chart](https://raw.githubusercontent.com/thedod/Arduino-Brain-Machine/master/session-visualization-proteus-33.png)
 
 #### "Creamy" Meditation (35m)
 ##### Based on Proteus P10: Regeneration
