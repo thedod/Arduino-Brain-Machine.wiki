@@ -16,7 +16,7 @@
 * Whenever you want to stop, just push the button to return to `ready` mode.
 
 * Once the session ends (after 15-35m, depending on session), the machine would enter `sleep` mode
-  (eye LEDs are off, saves battery, but it still wastes _some) power), and pressing the button would return it to `ready` mode.
+  (eye LEDs are off, saves battery, but it still wastes _some_ power), and pressing the button would return it to `ready` mode.
 
 ### Session descriptions and charts
 
