@@ -23,7 +23,7 @@
 
     *   [PDF doc](https://github.com/thedod/Arduino-Brain-Machine/blob/master/ProteusStandardSessionDescriptions.pdf) describing sessions for a Mindplace machine called Proteus as timelines of frequencies ([source](http://mindplacesupport.com/forum/showthread.php?644-Procyon-sessions-description&p=6053#post6053)). _[One of my most valuable discoveries so far: tried and tested frequency sessions, each with a short text description]._
 
-*   [Isocronic.io](https://isochronic.io/webapp/) (audio-only webapp). Has Many presets, an editor, and an online community.
+*   [Isocronic.io](https://isochronic.io/webapp/) (audio-only webapp). Has Many presets (e.g. [alpha/theta](http://isochronic.io/webapp/view.php?id=61), [low/high delta](http://isochronic.io/webapp/view.php?id=25)), an editor, and an online community.
 
 *   Brainwave Entrainment for [pain relief](https://pandorastar.co.uk/brainwave-entrainment-pain-relief/).
 
