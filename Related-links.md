@@ -13,7 +13,7 @@
 
 *   [פודקסט](https://www.osimhistoria.com/osimhistoria/oh_ep_307) של רן לוי עם השערה מסקרנת לגבי טבעם ותפקידם של גלי המוח (השערת 'קישור באמצעות סינכרון')
 
-*   Mindplace [support forum](http://mindplacesupport.com/forum/forum.php) _[check out their [**soundcloud channel**](https://soundcloud.com/mindplace): Tracks you can play and experience audion-only brainwave entrainment sessions. Looking for visuals to stare at? Try [this](https://zzzen.com/html/) 😉]_.  
+*   [Mindplace](https://mindplace.com/) support [forum](http://mindplacesupport.com/forum/forum.php) _[check out their [**soundcloud channel**](https://soundcloud.com/mindplace): Tracks you can play and experience audion-only brainwave entrainment sessions. Looking for visuals to stare at? Try [this](https://zzzen.com/html/) 😉]_.  
 
 *   A [thread](http://mindplacesupport.com/forum/showthread.php?3216-Intro-entrainment-programming-sequencing-questions) (by me) at the Minpdlace forum about the machine(s) I'm trying to build, and links recommended to me there:  
 
