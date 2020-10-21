@@ -11,7 +11,7 @@
 
 #### Questions? Feedback? [Contact me](https://thedod.github.io/#Contact)
 
-For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/the-brain-machine/) / [Lady Ada](https://www.adafruit.com/product/287)), hobbyists have the ability to build brainwave entrainment machines (also called called "brain machines" or "mind machines").  Let's build one too (and let's try and figure out what we're doing).
+For more than a decade now (e.g. [Mitch Altman](https://makezine.com/2008/11/13/the-brain-machine/) / [Lady Ada](https://www.adafruit.com/product/287)[*](https://en.wikipedia.org/wiki/Limor_Fried)), hobbyists have the ability to build brainwave entrainment machines (also called called "brain machines" or "[mind machines](https://duckduckgo.com/?q=mind+machine&t=lm&iar=images&iax=images&ia=images)").  Let's build one too (and let's try and figure out what we're doing).
 
 * [[How to use]] the machine.
 * [How to build](https://thedod.github.io/Arduino-Brain-Machine/) one _(code and schematics based on
