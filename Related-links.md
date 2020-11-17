@@ -29,7 +29,7 @@
   * [Binaural beats](https://en.wikipedia.org/wiki/Binaural_beats#Binaural_beats) (requires stereo)
   * [Isochronic tones](https://en.wikipedia.org/wiki/Isochronic_tones)
 
-*   [Sine (isochronic tone generation app)](https://sine.fdossena.com/webapp/) (audio-only webapp). Has Many presets (e.g. [alpha/theta](http://sine.fdossena.com/webapp/view.php?id=61), [low/high delta](http://sine.fdossena.com/webapp/view.php?id=25), [alpha->theta->...->gamma](https://sine.fdossena.com/webapp/view.php?id=22)), an editor, and an online community.
+*   [Sine](https://sine.fdossena.com/webapp/) (audio-only isochronic tone webapp). Has Many presets (e.g. [alpha/theta](http://sine.fdossena.com/webapp/view.php?id=61), [low/high delta](http://sine.fdossena.com/webapp/view.php?id=25), [alpha->theta->...->gamma](https://sine.fdossena.com/webapp/view.php?id=22)), an editor, and an online community.
 
 *   Brainwave Entrainment for [pain relief](https://pandorastar.co.uk/brainwave-entrainment-pain-relief/).
 
